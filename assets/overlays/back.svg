@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="1250" viewBox="0 0 750 1250">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F1026"/>
+      <stop offset="100%" stop-color="#2B2D73"/>
+    </linearGradient>
+    <filter id="glow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="12" result="b"/>
+      <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.25 0" result="ba"/>
+      <feMerge><feMergeNode in="ba"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="750" height="1250" rx="58" fill="url(#bg)"/>
+  <rect x="30" y="30" width="690" height="1190" rx="56" fill="none" stroke="#ffffff" stroke-width="10" opacity="0.60"/>
+  <rect x="52" y="52" width="646" height="1146" rx="46" fill="none" stroke="#F6D36B" stroke-width="4" opacity="0.55"/>
+
+  <g filter="url(#glow)">
+    <circle cx="375.0" cy="625.0" r="310" fill="none" stroke="#F6D36B" stroke-width="6" opacity="0.55"/>
+    <circle cx="375.0" cy="625.0" r="250" fill="none" stroke="#ffffff" stroke-width="4" opacity="0.35"/>
+    <polygon points="375.0,425.0 435.0,555.0 575.0,555.0 465.0,645.0
+                     505.0,795.0 375.0,715.0 245.0,795.0 285.0,645.0
+                     175.0,555.0 315.0,555.0"
+             fill="none" stroke="#ffffff" stroke-width="8" opacity="0.75"/>
+  </g>
+
+  <text x="375.0" y="200" text-anchor="middle" font-family="ui-sans-serif,system-ui" font-size="34" font-weight="800" fill="#ffffff" opacity="0.9" letter-spacing="2">
+    DAILY TAROT
+  </text>
+  <text x="375.0" y="1080" text-anchor="middle" font-family="ui-sans-serif,system-ui" font-size="30" font-weight="800" fill="#ffffff" opacity="0.85">
+    ✨ Happy • Light • Mystical ✨
+  </text>
+</svg>

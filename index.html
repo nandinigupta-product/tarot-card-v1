@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Daily Tarot • Real Deck Images</title>
+  <link rel="stylesheet" href="./styles.css"/>
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="badge">✨ Daily Tarot</div>
+      <h1>We’ll tell you about yourself — gently.</h1>
+      <p>Pick 3 cards for a happy, light, mystical reading.</p>
+      <button id="cta" class="cta">Get today’s reading</button>
+      <div class="hint">Tip: Add your 78 real deck images into <code>assets/cards/raw/</code> then run <code>node scripts/build-manifest.mjs</code>.</div>
+    </header>
+
+    <section id="stage" class="stage hidden">
+      <div class="shuffle">
+        <div class="orb"></div>
+        <div class="shuffleText">Shuffling the deck…</div>
+      </div>
+
+      <div id="spread" class="spread hidden"></div>
+
+      <section id="reading" class="reading hidden">
+        <h2>Your reading</h2>
+        <div id="individual" class="individual"></div>
+        <div class="combined">
+          <h3>Combined message</h3>
+          <p id="combinedText"></p>
+        </div>
+        <button id="again" class="secondary">Shuffle again</button>
+      </section>
+    </section>
+
+    <footer class="foot">Use only images you have rights to (public domain / CC0 / licensed).</footer>
+  </main>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

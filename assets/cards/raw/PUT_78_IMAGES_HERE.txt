@@ -1,0 +1,1 @@
+Drop your 78 card images in this folder, then run: node scripts/build-manifest.mjs
